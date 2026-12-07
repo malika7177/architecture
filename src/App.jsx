@@ -6,7 +6,7 @@ const gl = (pairs) => pairs.map(([w, m]) => ({ q: w, a: m }));
 
 const LESSONS = [
   {
-    id: 11, title: "Welcome to the World of Architecture", grammar: "Verb TO BE",
+    id: 1, title: "Welcome to the World of Architecture", grammar: "Verb TO BE",
     vocab: gl([
       ["architect", "a person who designs buildings"], ["client", "a person or organization that asks for a building"],
       ["construction", "the process of building something"], ["structure", "the way parts of a building are connected"],
@@ -30,7 +30,7 @@ const LESSONS = [
     review: "Architecture combines creativity, technical knowledge and understanding of people. Remember: I am · He/She/It is · You/We/They are.",
   },
   {
-    id: 12, title: "Types and Functions of Buildings", grammar: "Function & users",
+    id: 2, title: "Types and Functions of Buildings", grammar: "Function & users",
     vocab: gl([
       ["residential", "designed for living"], ["commercial", "used for business"], ["educational", "connected with education"],
       ["healthcare", "connected with medical treatment"], ["industrial", "used for manufacturing"], ["function", "the purpose of something"],
@@ -54,7 +54,7 @@ const LESSONS = [
     review: "Form follows function: a successful building is functional, safe, accessible and comfortable — not only attractive.",
   },
   {
-    id: 13, title: "Parts and Elements of a Building", grammar: "Describing parts",
+    id: 3, title: "Parts and Elements of a Building", grammar: "Describing parts",
     vocab: gl([
       ["foundation", "a structure that supports a building from below"], ["roof", "the top covering of a building"], ["façade", "the outside face of a building"],
       ["wall", "a vertical structure separating or enclosing spaces"], ["entrance", "an opening that allows people to enter"], ["window", "an opening that lets in light and air"],
@@ -78,7 +78,7 @@ const LESSONS = [
     review: "Every element of a building has a function, and successful architecture brings these elements together into one coherent design.",
   },
   {
-    id: 14, title: "Rooms, Spaces and Interior Design", grammar: "Public vs private",
+    id: 4, title: "Rooms, Spaces and Interior Design", grammar: "Public vs private",
     vocab: gl([
       ["living room", "a space for relaxing and receiving guests"], ["bedroom", "a room for sleeping"], ["kitchen", "a space used for preparing food"],
       ["bathroom", "a room for washing and personal hygiene"], ["workspace", "a space for working or studying"], ["corridor", "an area connecting different rooms"],
@@ -103,7 +103,7 @@ const LESSONS = [
     review: "A well-designed space should make people's activities easier, not more difficult.",
   },
   {
-    id: 15, title: "Shapes, Forms and Geometric Elements", grammar: "Shape & function",
+    id: 5, title: "Shapes, Forms and Geometric Elements", grammar: "Shape & function",
     vocab: gl([
       ["shape", "the visible outline or appearance of something"], ["form", "a three-dimensional architectural shape"], ["circle", "a round, flat shape"],
       ["square", "a flat shape with four equal sides"], ["triangle", "a flat surface with three sides"], ["rectangle", "a flat shape with four sides and four right angles"],
